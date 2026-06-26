@@ -26,17 +26,10 @@ A simple e-commerce web application built with **HTML**, **CSS**, and **Vanilla 
 mini-ecommerce/
 │
 ├── index.html
-├── products.html
-├── cart.html
-├── css/
-│   └── style.css
-├── js/
-│   ├── app.js
-│   ├── products.js
-│   ├── cart.js
-│   └── storage.js
-├── assets/
-│   └── images/
+├──style.css
+├── app.js
+├── img/
+│   └──profile.jpg
 └── README.md
 ```
 
@@ -54,7 +47,7 @@ This allows users to refresh the page or revisit the application without losing 
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/mini-ecommerce.git
+git clone git@github.com:abbasZak/Mini-E-commerce.git
 ```
 
 2. Open the project folder.
@@ -102,7 +95,7 @@ Full Stack Software Engineer
 
 LinkedIn: https://www.linkedin.com/in/abbas-zakariya-b40729252/
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/abbasZak/
 
 ---
 
