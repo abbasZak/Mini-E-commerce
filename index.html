@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaShop - E-Commerce Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="loader-wrapper" id="loader">
+            <div class="loader-card">
+
+            <div class="loader-icon">
+                <i class="ri-shopping-bag-4-line"></i>
+            </div>
+
+            <h2>Loading amazing products...</h2>
+            <p>Please wait while we fetch the best deals for you.</p>
+
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+
+            <span class="loader-percent">0%</span>
+
+        </div>
+    </div>
+
+    <div class="search-loader">
+        <div class="search-loader-card">
+            
+        </div>
+    </div>
+
+        <aside>
+            <div class="sidebarLogo">
+                <i class="ri-shopping-bag-4-line"></i>
+                <span>NovaShop</span>
+            </div>
+
+            <ul>
+                <li class="active">
+                    <i class="ri-home-5-line"></i>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <i class="ri-grid-line"></i>
+                    <a href="#">Categories</a>
+                </li>
+                <li class="has-badge">
+                    <i class="ri-percent-line"></i>
+                    <a href="#">Deals</a>
+                    <span class="badge badge-hot">Hot</span>
+                </li>
+                <li>
+                    <i class="ri-sparkling-line"></i>
+                    <a href="#">New Arrivals</a>
+                </li>
+                <li>
+                    <i class="ri-fire-line"></i>
+                    <a href="#">Best Sellers</a>
+                </li>
+                <li>
+                    <i class="ri-bookmark-3-line"></i>
+                    <a href="#">Brands</a>
+                </li>
+                <li>
+                    <i class="ri-stack-line"></i>
+                    <a href="#">Collections</a>
+                </li>
+                <hr class="menu-divider">
+                <li>
+                    <i class="ri-file-list-3-line"></i>
+                    <a href="#">My Orders</a>
+                </li>
+                <li>
+                    <i class="ri-heart-line"></i>
+                    <a href="#">Wishlist</a>
+                </li>
+                <li>
+                    <i class="ri-coupon-2-line"></i>
+                    <a href="#">Coupons</a>
+                </li>
+                <li>
+                    <i class="ri-map-pin-line"></i>
+                    <a href="#">Addresses</a>
+                </li>
+                <li>
+                    <i class="ri-settings-3-line"></i>
+                    <a href="#">Account Settings</a>
+                </li>
+            </ul>
+        </aside>
+
+        <div class="main-layout">
+            
+            <nav>
+                <button class="mobile-menu-btn" id="menuToggle">
+                    <i class="ri-menu-line"></i>
+                </button>
+
+                <div class="search-container">
+                    <i class="ri-search-line"></i>
+                    <input type="text" placeholder="Search for products, brands and more..." id="searchInput">
+                </div>
+
+                <div class="nav-actions">
+                    <div class="nav-wishlist">
+                        <i class="ri-heart-line"></i>
+                        <span>Wishlist</span>
+                    </div>
+
+                    <div class="nav-notification">
+                        <span class="counter">3</span>
+                        <i class="ri-shopping-cart-2-line"></i>
+
+                        <div class="carts">
+                                <div class="cart-item">
+                                    <div class="cart-image">
+                                        <img src="./Img/profile.jpg" alt="Product Image">
+                                    </div>
+                                    
+                                    <div class="cart-content">
+                                        <h5 class="product-title">Premium Shirt</h5>
+                                        <span class="product-price">$9.00</span>
+                                    </div>
+
+                                    <button class="cart-delete-btn" aria-label="Delete item">
+                                        <i class="ri-delete-bin-line"></i>
+                                    </button>
+                                </div>
+
+                            <div class="checkout-container">
+                                <div class="cart-summary">
+                                    <span>Total:</span>
+                                    <strong>$9.00</strong>
+                                </div>
+                                <button class="checkout-btn">Proceed to Checkout</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="nav-profile">
+                        <img src="./Img/profile.jpg" alt="Profile Image">
+                        <span>Alina Putri</span>
+                        <i class="ri-arrow-down-s-line"></i>
+                    </div>
+                </div>
+            </nav>
+
+            <main>
+    <section class="hero-carousel-container">
+    
+    <div class="carousel-track">
+        
+        <div class="hero-slide active-slide">
+            <div class="hero-text">
+                <span class="hero-badge">New Collection</span>
+                <h1>Find Your Style,<br>Love Your Look</h1>
+                <p>Discover the latest trends in fashion, beauty, and lifestyle.</p>
+                <button class="hero-btn">Shop Now <i class="ri-arrow-right-line"></i></button>
+            </div>
+            <div class="hero-image-wrap">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=600" alt="Model 1">
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <div class="hero-text">
+                <span class="hero-badge">Summer Essentials</span>
+                <h1>Refresh Your Wardrobe<br>For The Sun ☀️</h1>
+                <p>Get up to 50% off on all seasonal wear options.</p>
+                <button class="hero-btn">Explore <i class="ri-arrow-right-line"></i></button>
+            </div>
+            <div class="hero-image-wrap">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=600" alt="Model 2">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="banner-dots">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+        <span class="dot" data-slide="3"></span>
+    </div>
+</section>
+
+    <section class="mini-categories">
+        <!-- <div class="cat-item">
+            <div class="cat-icon-box"><i class="ri-shirt-line"></i></div>
+            <span>Fashion</span>
+        </div>
+        <div class="cat-item">
+            <div class="cat-icon-box"><i class="ri-handbag-line"></i></div>
+            <span>Beauty</span>
+        </div>
+        <div class="cat-item">
+            <div class="cat-icon-box"><i class="ri-headphone-line"></i></div>
+            <span>Electronics</span>
+        </div>
+        <div class="cat-item">
+            <div class="cat-icon-box"><i class="ri-home-4-line"></i></div>
+            <span>Home & Living</span>
+        </div>
+        <div class="cat-item">
+            <div class="cat-icon-box"><i class="ri-basketball-line"></i></div>
+            <span>Sports</span>
+        </div>
+        <div class="cat-item">
+            <div class="cat-icon-box"><i class="ri-more-fill"></i></div>
+            <span>More</span>
+        </div> -->
+    </section>
+
+    <section class="promo-grid">
+        <div class="promo-card flash-sale">
+            <div class="promo-info">
+                <span class="promo-title">Flash Sale</span>
+                <p class="promo-subtitle">Limited time deals</p>
+                <span class="discount-lbl">Up to 70% Off</span>
+                <div class="timer">02 : 45 : 18</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=200" alt="Flash Sale Item">
+        </div>
+
+        <div class="promo-card free-shipping">
+            <div class="promo-info">
+                <span class="promo-title">Free Shipping</span>
+                <p class="promo-subtitle">On orders over $50</p>
+                <a href="#" class="promo-link">Shop now <i class="ri-arrow-right-line"></i></a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=200" alt="Free Shipping Box">
+        </div>
+
+        <div class="promo-card new-arrival">
+            <div class="promo-info">
+                <span class="promo-title">New Arrivals</span>
+                <p class="promo-subtitle">Check out the latest trends</p>
+                <a href="#" class="promo-link">Shop now <i class="ri-arrow-right-line"></i></a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=200" alt="Sunglasses">
+        </div>
+    </section>
+
+        <section class="products-section">
+            <div class="section-header">
+                <h2>Best Deals For You</h2>
+                <a href="#" class="view-all-link">View All</a>
+            </div>
+
+            <div class="AllProducts">
+                <!-- <div class="product-card">
+                <div class="card-badge">-25%</div>
+                <button class="wishlist-btn"><i class="ri-heart-line"></i></button>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=300" alt="Air Max 270 React">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Air Max 270 React</h3>
+                    <p class="product-cat">Women's Shoes</p>
+                    
+                    <div class="product-footer">
+                        <div class="footer-left">
+                            <div class="price-row">
+                                <span class="current-price">$129.99</span>
+                                <span class="old-price">$160.00</span>
+                            </div>
+                            <div class="rating-row">
+                                <i class="ri-star-fill"></i>
+                                <span>4.8 <span class="review-count">(124)</span></span>
+                            </div>
+                        </div>
+                        
+                        <button class="add-to-cart-btn" title="Add to Cart">
+                            <i class="ri-shopping-cart-2-line"></i>Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="product-card">
+                <div class="card-badge">-30%</div>
+                <button class="wishlist-btn"><i class="ri-heart-line"></i></button>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=300" alt="Chanel Chance">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Chanel Chance Eau</h3>
+                    <p class="product-cat">Tendre EDP 100ml</p>
+                    <div class="price-row">
+                        <span class="current-price">$89.99</span>
+                        <span class="old-price">$120.00</span>
+                    </div>
+                    <div class="rating-row">
+                        <i class="ri-star-fill"></i>
+                        <span>4.7 <span class="review-count">(85)</span></span>
+                    </div>
+
+                    <button class="add-to-cart-btn">
+                        <i class="ri-shopping-cart-2-line"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <button class="wishlist-btn"><i class="ri-heart-line"></i></button>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=300" alt="Sony WH-1000XM5">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-name">Sony WH-1000XM5</h3>
+                    <p class="product-cat">Wireless Headphones</p>
+                    <div class="price-row">
+                        <span class="current-price">$299.00</span>
+                    </div>
+                    <div class="rating-row">
+                        <i class="ri-star-fill"></i>
+                        <span>4.9 <span class="review-count">(170)</span></span>
+                    </div>
+
+                    <button class="add-to-cart-btn">
+                        <i class="ri-shopping-cart-2-line"></i> Add to Cart
+                    </button>
+                </div>
+            </div> -->
+        </div>    
+            </div>
+            
+    </section>
+</main>
+
+        </div>
+
+    </div>
+    <div id="toast-container"></div>
+    <script src="app.js"></script>
+    <script src="sidebar.js"></script>
+</body>
+</html>
